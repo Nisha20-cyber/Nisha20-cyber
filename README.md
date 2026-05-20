@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nisha 👋
 
-<!--
-**Nisha20-cyber/Nisha20-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Cybersecurity Student  
+🔐 Interested in Ethical Hacking & Cybersecurity  
+💻 Learning Java, Python & Web Development  
+🌱 Currently improving my skills through projects and internships  
 
-Here are some ideas to get you started:
+## Skills
+- Java
+- Python
+- GitHub
+- HTML/CSS (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Become an Ethical Hacker
+- Build strong cybersecurity projects
+- Start freelancing
+
+## Connect With Me
+LinkedIn: https://www.linkedin.com/in/nisha-patteril-991870371/
